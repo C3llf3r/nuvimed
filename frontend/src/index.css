@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/* ── Dark Violet Theme (Charcoal canvas, Violet accents) ── */
+@theme {
+  /* Brand & Accent */
+  --color-primary: #8b5cf6;
+  --color-primary-dark: #7c3aed;
+  --color-primary-light: #a78bfa;
+  --color-danger: #f87171;
+  --color-danger-dark: #ef4444;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+
+  /* Surface colors (canvas oscuro → tarjetas charcoal) */
+  --color-white: #18181b;       /* bg-white ahora es charcoal para tarjetas */
+  --color-white-pure: #ffffff;
+  --color-black: #000000;
+
+  /* Gray ladder → inverted for dark mode */
+  --color-gray-50: #000000;    
+  --color-gray-100: #09090b;   /* bg-gray-100 ahora es el fondo principal casi negro */
+  --color-gray-200: #27272a;   /* bg-gray-200 bordes sutiles */
+  --color-gray-300: #3f3f46;   /* bg-gray-300 bordes mas marcados */
+  --color-gray-400: #52525b;
+  --color-gray-500: #a1a1aa;   /* text-gray-500 texto secundario */
+  --color-gray-600: #d4d4d8;
+  --color-gray-700: #e4e4e7;
+  --color-gray-800: #f4f4f5;
+  --color-gray-900: #fafafa;   /* text-gray-900 texto principal claro */
+
+  /* Semantic text tokens */
+  --color-surface: #18181b;
+  --color-muted: #a1a1aa;
+  --color-muted-2: #71717a;
+  --color-faint: #d4d4d8;
+  --color-on-primary: #ffffff;
+
+  /* Alert backgrounds */
+  --color-red-50: rgba(248, 113, 113, 0.1);
+  --color-red-100: rgba(248, 113, 113, 0.15);
+  --color-red-200: rgba(248, 113, 113, 0.2);
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --color-red-700: #b91c1c;
+  --color-green-50: rgba(52, 211, 153, 0.1);
+  --color-green-100: rgba(52, 211, 153, 0.15);
+  --color-green-500: #10b981;
+  --color-green-600: #059669;
+  --color-green-700: #047857;
+  --color-green-800: #065f46;
+  --color-yellow-50: rgba(251, 191, 36, 0.1);
+  --color-yellow-100: rgba(251, 191, 36, 0.15);
+  --color-yellow-200: rgba(251, 191, 36, 0.2);
+  --color-yellow-500: #f59e0b;
+  --color-orange-50: rgba(251, 146, 60, 0.1);
+  --color-orange-100: rgba(251, 146, 60, 0.15);
+  --color-orange-200: rgba(251, 146, 60, 0.2);
+  --color-orange-500: #f97316;
+
+  /* Shadows para dark mode */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --shadow-2xl: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+@layer base {
+  /* Headings: weight 500 con letter-spacing negativo */
+  .h-display {
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.42px;
+  }
+  .h-lg {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  .h-md {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+  .h-sm {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+  .btn-label {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #09090b;
+  color: #fafafa;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* Selection color — violet */
+::selection {
+  background-color: rgba(139, 92, 246, 0.3);
+  color: inherit;
+}
+
+/* Placeholder text */
+::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}

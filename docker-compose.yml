@@ -1,0 +1,18 @@
+services:
+  nuvimed_backend:
+    build:
+      context: ./backend
+    container_name: nuvimed_backend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8008:8008"
+    volumes:
+      - ./backend/mediband.db:/app/mediband.db
+      - ./backend/mediband.db-wal:/app/mediband.db-wal
+      - ./backend/mediband.db-shm:/app/mediband.db-shm
+      - ./backend/uploads:/app/uploads
+      - ./backend/logs:/app/logs
+    environment:
+      - ENV=production
+      - DB_PATH=mediband.db
+      - JWT_SECRET=mediband-jwt-secret-2026

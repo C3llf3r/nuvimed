@@ -1,0 +1,12 @@
+{
+  "welcome": "Bienvenido a NuviMed",
+  "description": "El mejor sistema de alertas médicas",
+  "login": "Iniciar Sesión",
+  "pet_title": "Protege a tu Mascota",
+  "pet_subtitle": "Obtén una placa QR inteligente con notificaciones GPS para tu mejor amigo.",
+  "pet_name": "Nombre de la Mascota",
+  "pet_species": "Especie (Perro, Gato...)",
+  "pet_breed": "Raza",
+  "pet_price": "Suscripción Premium: $15 / año",
+  "pet_submit": "Continuar al Pago Seguro"
+}

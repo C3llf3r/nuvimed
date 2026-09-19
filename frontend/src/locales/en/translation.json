@@ -1,0 +1,12 @@
+{
+  "welcome": "Welcome to NuviMed",
+  "description": "The best medical alert system",
+  "login": "Login",
+  "pet_title": "Protect your Pet",
+  "pet_subtitle": "Get a smart QR tag with GPS notifications for your best friend.",
+  "pet_name": "Pet Name",
+  "pet_species": "Species (Dog, Cat...)",
+  "pet_breed": "Breed",
+  "pet_price": "Premium Subscription: $15 / year",
+  "pet_submit": "Proceed to Secure Checkout"
+}
